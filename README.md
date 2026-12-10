@@ -1,70 +1,57 @@
 <div align="center">
-  <h1>Hi there, I'm Rahul Kumar 👋</h1>
-</div> 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Full-Stack+Developer;Creative+Problem+Solver" alt="Typing SVG" />
+  <h1>Hi, I'm Rahul 👋</h1>
+  <p>B.Tech CSE (AI & ML) student building deep learning pipelines, computer vision tools, and full-stack apps.</p>
 </div>
-
-<p align="center">
-  Passionate about bridging the gap between cutting-edge Artificial Intelligence and robust Full-Stack Web Development. I build intelligent, scalable applications that solve real-world problems.
-</p>
-
-----
-
-### 💫 About Me
-
-
-- 🎓 Pursuing my **B.Tech in Computer Science Engineering (Specialization in AI & ML)**.
-- 🚀 Currently focused on **deep learning architectures, real-time object detection**, and integrating machine learning models into production-ready web and mobile applications.
-- 💻 **What I'm building:** Continuously expanding my portfolio with projects like **TalentScout** (an intelligent hiring assistant chatbot), **Atmos** (a sleek weather application), and robust MVC-architecture platforms like a **Supermarket Management System** in Java.
-- 🌱 **What I'm learning:** Advanced transformers, GANs, MLOps practices, and writing academic research papers.
-- 🎭 **Beyond the terminal:** When I'm not debugging tensor dimensions, you can find me crafting photorealistic, cinematic text-to-image prompts, participating in theater productions, or optimizing gyroscope controls in mobile gaming.
-- 🏆 **Achievement:** Recipient of the Medallion of Excellence at the IndiaSkills Regional Competition.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### What I'm Working On
+- **AI & Computer Vision:** Training deep learning models for real-time object detection and working on research papers around applied ML.
+- **Projects:**
+  - **TalentScout** — LLM-powered hiring assistant chatbot.
+  - **Atmos** — Weather forecasting web app.
+  - **Supermarket Management System** — Java MVC desktop application backed by MySQL.
+- **Currently Exploring:** Transformer architectures, GANs, and MLOps workflows.
+- **Outside of Code:** Scoring background music for theater performances, crafting AI image prompts, and playing mobile FPS games on gyro.
+- **Highlight:** Medallion of Excellence — IndiaSkills Regional Competition (Water Technology).
 
-**🧠 AI, Machine Learning & Data Science**  
+---
+
+### Tech Stack
+
+**AI / ML & Data**
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=black)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 
-**🌐 Full-Stack Web & Mobile Development**  
+**Web & Backend**
 ![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 
-**💻 Languages**  
+**Languages**
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-**🗄️ Databases & Infrastructure**  
+**Databases & Tools**
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
----
 
-### 🤝 Let's Connect
-
-Looking to collaborate on open-source ML/CV projects, innovative AI applications, or just want to chat about tech? Feel free to reach out!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahul-kumar-635b02327/) 
+### Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahul-kumar-635b02327/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulk57220@gmail.com)
 
-<br>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rahulkumar7189&label=Today%27s%20Profile%20Views&color=0e75b6&style=for-the-badge" alt="Today's Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=rahulkumar7189&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
-
